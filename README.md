@@ -24,7 +24,9 @@ The project utilizes a robust Star Schema involving:
 - **Dimension Tables:** `accounts` (Sectors and locations), `products` (Prices and series), and `sales_teams` (Agents and managers).
 
 ## 🖼️ Dashboard Preview
-![Dashboard Screenshot](your_screenshot_link_here.png)
+<p align="center">
+  <img src="dashboard_preview.png" width="800" title="Sales Dashboard Preview">
+</p>
 
 ## 📂 Project Structure
 - `Sales_Performance_Intelligence.pbix`: The main Power BI file.
